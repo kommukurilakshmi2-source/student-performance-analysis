@@ -1,0 +1,16 @@
+student_id,name,study_hours_per_week,attendance_percent,math_marks,science_marks,english_marks
+S001,Asha,5,90,78,82,80
+S002,Ravi,3,75,55,60,62
+S003,Mina,8,98,92,94,90
+S004,Arjun,6,88,81,79,85
+S005,Sara,7,95,88,90,87
+S006,Kiran,2,65,48,50,58
+S007,Neha,9,99,95,97,96
+S008,Vikram,4,80,67,70,72
+S009,Diya,6,92,84,86,83
+S010,Rahul,3,70,52,57,59
+S011,Isha,8,96,91,93,92
+S012,Manoj,5,85,73,75,78
+S013,Tara,7,93,86,89,88
+S014,Aman,2,68,45,49,51
+S015,Pooja,9,97,96,98,95
